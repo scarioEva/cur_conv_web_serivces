@@ -29,8 +29,8 @@ JMeter test plans are included (`jmeterCurConvRS.jmx` and the stress-test varian
 
 ## Related repositories
 
-- [travel-agency-rest-api](https://github.com/scarioEva/travel-agency-rest-api) — the Node.js/Express API that calls this service
-- [travel-agency-web-app](https://github.com/scarioEva/travel-agency-web-app) — the React front-end
+- [travel-agency-rest-api](https://github.com/scarioEva/travel-agency-rest-api), the Node.js/Express API that calls this service
+- [travel-agency-web-app](https://github.com/scarioEva/travel-agency-web-app), the React front-end
 
 ## Copyright and Licence
 
