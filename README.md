@@ -31,3 +31,9 @@ JMeter test plans are included (`jmeterCurConvRS.jmx` and the stress-test varian
 
 - [travel-agency-rest-api](https://github.com/scarioEva/travel-agency-rest-api) — the Node.js/Express API that calls this service
 - [travel-agency-web-app](https://github.com/scarioEva/travel-agency-web-app) — the React front-end
+
+## Copyright and Licence
+
+Copyright (c) 2024 Akhil Ashokan. All rights reserved. Shared for
+portfolio viewing only. No copying, reuse, redistribution, or submission
+as coursework without written permission. See the [LICENSE](LICENSE) file.
